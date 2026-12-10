@@ -4,11 +4,11 @@ Tự viết bằng lời của bạn, kể cả khi nhóm chiếu chung một b�
 
 ## Slide 1 · Kết luận
 
-Đề xuất **Thử nghiệm nhỏ** SổSạch với 15 văn phòng kế toán trong 3 tháng, giá gói kết hợp **1.990.000 đồng/tháng** (gồm 1.000 hoá đơn, vượt 2.200 đồng/hoá đơn), vì kịch bản cơ sở đạt NPV +935,5 triệu đồng và LTV ÷ CAC = 10,1 lần nhưng kịch bản xấu hết tiền ngay tháng 7 (NPV -5.001,5 triệu đồng).
+Kiến nghị **Thử nghiệm nhỏ** SổSạch trên 15 văn phòng kế toán trong 3 tháng với gói kết hợp **1.990.000 đồng/tháng** (bao gồm 1.000 hoá đơn, vượt hạn mức 2.200 đồng/hoá đơn), bởi kịch bản cơ sở đạt NPV +935,5 triệu đồng (LTV ÷ CAC = 10,1 lần) nhưng kịch bản xấu hết tiền ở tháng 7 (NPV -5.001,5 triệu đồng).
 
-- **Điều kiện mở rộng sau 3 tháng:** doanh thu bình quân đạt từ 3,72 triệu đồng/khách/tháng trở lên và CAC không vượt 11 triệu đồng/khách.
-- **Lý do giữ mức giá:** phí vượt 2.200 đ/hoá đơn đạt giá sàn 2.113 đ; khách thường trả 24,9% lương nhân viên nhập liệu (8 triệu), biên sau chia đối tác 0% đạt 68,8%.
-- **Kế hoạch cắt giảm nếu rơi vào kịch bản xấu từ tháng 4:** hoãn tuyển, thu hẹp đội ngũ từ 6 xuống 4 người và tạm dừng chi bán hàng mới để giữ dòng tiền.
+- **Điều kiện mở rộng sau 3 tháng:** doanh thu bình quân đạt từ 3.713.926 đồng/khách/tháng trở lên (ngưỡng hoà vốn) và CAC không vượt trần 11.097.587 đồng/khách.
+- **Cơ sở định giá:** phí vượt 2.200 đ/hoá đơn đạt giá sàn 2.113 đ; văn phòng nhỏ chỉ trả 24,9% lương nhân viên nhập liệu (8 triệu), biên gộp sau chia đối tác 0% đạt 68,8%.
+- **Phương án cắt giảm nếu rơi vào kịch bản xấu từ tháng 4:** hoãn tuyển dụng, thu hẹp nhân sự từ 6 xuống 4 người và tạm dừng chi bán mới để bảo toàn tiền mặt.
 
 ## Slide 2 · Bằng chứng
 
@@ -28,10 +28,10 @@ Số của kịch bản cơ sở, trừ dòng ghi "xấu". Giữ nguyên chữ �
 
 ## Slide 3 · Rủi ro
 
-- **Biến nguy hiểm nhất (Sheet 5, B66):** **Doanh thu bình quân giảm** — chỉ cần giảm 20% thì NPV giảm 2.900,6 triệu đồng (tụt xuống -1.965,1 triệu, hết tiền tháng 8).
-- **Vì sao dễ xảy ra:** 64,9% doanh thu đến từ nhóm văn phòng lớn (30% tệp khách), nhưng nhóm này phải trả 8,59 triệu/tháng (bằng 107,4% lương 1 nhân viên nhập liệu) nên có lý do bỏ đi; nếu mất nhóm này, NPV tụt còn -3.827,4 triệu và hết tiền ngay tháng 7.
-- **Luật xử lý (Sheet 7, câu 4):** NẾU doanh thu bình quân giảm dưới 3,72 triệu/tháng TRONG 2 tháng liên tiếp trên ít nhất 15 văn phòng THÌ dừng mở rộng bán hàng và thiết kế lại bậc giá cho văn phòng lớn. KHÔNG THÌ không giảm giá gói cơ bản 1,99 triệu hay hạ phí vượt dưới giá sàn 2.113 đ.
-- **Mức cảnh báo theo dõi hằng tuần (Sheet 5, dòng 72–77):** ngưỡng nguy khi doanh thu bình quân < 3.713.926 đ/tháng, biên gộp < 62,3%, CAC > 11.097.587 đ, khách mới tháng đầu < 11 khách, chi phí cố định > 245.357.465 đ/tháng, chia đối tác > 6,5% (Product Manager và Kế toán theo dõi hằng tuần).
+- **Biến nguy hiểm nhất (Sheet 5, B66):** **Doanh thu bình quân giảm** — mức giảm 20% kéo NPV hụt 2.900,6 triệu đồng (xuống -1.965,1 triệu, hết tiền tháng 8).
+- **Nguyên nhân rủi ro cao:** 64,9% doanh thu phụ thuộc vào nhóm văn phòng lớn (chiếm 30% tệp khách), nhưng nhóm này phải chi 8,59 triệu/tháng (bằng 107,4% lương 1 nhân viên nhập liệu) nên có động cơ rời đi; nếu mất nhóm khách lớn, NPV giảm còn -3.827,4 triệu và hết tiền ở tháng 7.
+- **Luật xử lý (Sheet 7, câu 4):** NẾU doanh thu bình quân xuống dưới 3.713.926 đ/tháng TRONG 2 tháng liên tiếp trên tối thiểu 15 văn phòng THÌ dừng mở rộng bán hàng và cơ cấu lại bậc giá cho văn phòng lớn. KHÔNG THÌ không hạ giá gói cơ bản 1,99 triệu hoặc giảm phí vượt dưới giá sàn 2.113 đ.
+- **Mức cảnh báo theo dõi hằng tuần (Sheet 5, dòng 72–77 & Sheet 2):** ngưỡng nguy khi doanh thu bình quân < 3.713.926 đ/tháng, biên gộp < 62,3%, CAC > 11.097.587 đ, khách mới tháng đầu < 11 khách, chi phí cố định > 245.357.465 đ/tháng, chia đối tác > 6,5%; mức đáng lo theo Sheet 2 là tiền AI/doanh thu 30–60% (khách lớn đang ở 32,8%). Product Manager và Kế toán theo dõi hằng tuần.
 
 ## Link slide của nhóm (nếu có)
 
